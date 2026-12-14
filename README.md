@@ -30,4 +30,4 @@ Baixar o limiar de 0,5 para 0,3 elevou o recall para 0,92, mas derrubou a precis
 - Usei GridSearchCV escolhendo pelo recall, chegando a max_depth=10 e min_samples_leaf=5
 
 ## Como executar
-Abra o notebook `deteccao-fraude.ipynb` e execute todas as células. O dataset é lido pelo link, sem download.
+Abra o notebook `deteccao-fraude-cartao-credito.ipynb` e execute todas as células. O dataset é lido pelo link, sem download.
